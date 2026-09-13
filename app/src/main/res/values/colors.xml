@@ -1,0 +1,13 @@
+<resources>
+    <color name="bubble_sent">#DCF8C6</color>
+    <color name="bubble_received">#FFFFFF</color>
+    <color name="bubble_system">#E1F0FA</color>
+    <color name="chat_background">#ECE5DD</color>
+    <color name="star_color">#F5B301</color>
+    <color name="primary">#075E54</color>
+    <color name="primary_dark">#054C44</color>
+    <color name="accent">#25D366</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="bubble_highlight">#FFF59D</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ChatViewer</string>
+    <string name="import_chat">Importar chat</string>
+    <string name="no_chats">Aún no has importado ningún chat.\nToca el botón + para empezar.</string>
+    <string name="menu_starred">Destacados</string>
+    <string name="menu_gallery">Fotos y videos</string>
+    <string name="menu_search">Buscar</string>
+    <string name="star">Destacar</string>
+    <string name="unstar">Quitar destacado</string>
+    <string name="importing">Importando chat…</string>
+    <string name="pick_my_name_title">¿Cuál de estos nombres eres tú?</string>
+    <string name="no_starred">No has destacado ningún mensaje todavía.\nMantén presionado un mensaje para destacarlo.</string>
+    <string name="no_media">Este chat no tiene fotos ni videos.</string>
+</resources>
