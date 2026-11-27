@@ -30,7 +30,7 @@
             android:layout_width="220dp"
             android:layout_height="220dp"
             android:scaleType="centerCrop"
-            android:background="#DDD"
+            android:background="@color/media_placeholder"
             android:contentDescription="@null" />
 
         <TextView

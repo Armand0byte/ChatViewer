@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">ChatViewer</string>
+    <string name="switch_to_dark_mode">Cambiar a modo oscuro</string>
+    <string name="switch_to_light_mode">Cambiar a modo claro</string>
     <string name="import_chat">Importar chat</string>
     <string name="no_chats">Aún no has importado ningún chat.\nToca el botón + para empezar.</string>
     <string name="menu_starred">Destacados</string>
